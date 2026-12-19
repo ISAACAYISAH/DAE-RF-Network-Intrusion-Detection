@@ -1,0 +1,10 @@
+# Direct Python dependencies imported by the thesis appendix scripts.
+# Versions are intentionally not pinned: the appendix does not record a verified
+# working lockfile. Test compatibility, then pin exact versions for release.
+numpy
+pandas
+scipy
+scikit-learn
+tensorflow
+joblib
+matplotlib
